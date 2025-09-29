@@ -1,4 +1,4 @@
-# 📊 Project Management Dashboard (Power BI)
+# 📊 Project Management Dashboard using Power BI
 
 ##  Overview
 
