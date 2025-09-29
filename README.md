@@ -16,7 +16,7 @@ The dataset contains detailed information about projects, including:
 * **Geography:** Regions (North, South, East, West in North America & Europe)
 * **Complexity:** High, Medium, Low classification
 
-📂 [Find the dataset here](Project Management Dataset.csv) 
+📂 [Find the dataset here](https://github.com/FairouzGhazaly/Project-Management-Dashboard/blob/main/Project%20Management%20Dataset.csv) 
 
 
 ## Project Highlights
